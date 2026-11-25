@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Bilgi Kütüphanesi | Ana Sayfa</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Dahili CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            color: #1e293b;
+            background-color: #ffffff;
+        }
+
+        /* Üst Menü */
+        .ust-menu {
+            background-color: #0f2537;
+            color: #ffffff;
+            border-bottom: 4px solid #f59e0b;
+            height: 80px;
+            line-height: 80px;
+        }
+
+        .logo {
+            color: #ffca28;
+            font-weight: bold;
+            display: inline;
+        }
+
+        .menu-link {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        /* Ana Tanıtım Alanı */
+        .ana-tanitim {
+            background-color: #ffca28;
+            color: #0f2537;
+            border-bottom: 4px solid #0f2537;
+        }
+
+        .ana-tanitim h1 {
+            font-size: 38px;
+            font-weight: bold;
+        }
+
+        .alt-yazi {
+            font-size: 18px;
+        }
+
+        /* Bölüm Arka Planları */
+        .bolum-beyaz {
+            background-color: #ffffff;
+        }
+
+        .bolum-acik-sari {
+            background-color: #fefce8;
+            border-top: 2px solid #f59e0b;
+            border-bottom: 2px solid #f59e0b;
+        }
+
+        .baslik {
+            font-weight: bold;
+            color: #0f2537;
+            border-left: 6px solid #f59e0b;
+        }
+
+        .cerceveli-resim {
+            border: 4px solid #f59e0b;
+        }
+
+        .kucuk-resim {
+            border: 3px solid #0f2537;
+            height: 180px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .kitap-kapak {
+            border: 3px solid #f59e0b;
+            height: 220px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        /* Kitap Kategorileri Kutuları */
+        .kutu {
+            background-color: #ffffff;
+            border: 2px solid #0f2537;
+            border-top: 6px solid #f59e0b;
+        }
+
+        /* Öne Çıkan Kitap Kartları */
+        .kitap-kutusu {
+            background-color: #ffffff;
+            border: 2px solid #cbd5e1;
+            text-align: center;
+        }
+
+        .one-cikan-kitap {
+            background-color: #fff8db;
+            border: 3px solid #f59e0b;
+        }
+
+        .kategori-etiket {
+            color: #b45309;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        /* Çalışma Saatleri ve Duyuru Kutusu */
+        .duyuru-kutusu {
+            background-color: #fefce8;
+            border: 2px solid #0f2537;
+            border-left: 8px solid #f59e0b;
+        }
+
+        /* Alt Bilgi */
+        .alt-bilgi {
+            background-color: #0f2537;
+            color: #ffffff;
+            border-top: 5px solid #f59e0b;
+        }
+
+        .dis-link {
+            color: #ffca28;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .telif {
+            font-size: 14px;
+            color: #cbd5e1;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Üst Menü -->
+    <div class="ust-menu">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h2 class="logo">BİLGİ KÜTÜPHANESİ</h2>
+                </div>
+                <div class="col-md-8 text-end">
+                    <a href="#hakkimizda" class="menu-link me-4">Hakkımızda</a>
+                    <a href="#kategoriler" class="menu-link me-4">Kategoriler</a>
+                    <a href="#kitaplar" class="menu-link me-4">Kitaplar</a>
+                    <a href="#galeri" class="menu-link me-4">Salonlarımız</a>
+                    <a href="#iletisim" class="menu-link">İletişim</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ana Tanıtım Alanı (Sağda Büyük Kütüphane Görseli ile) -->
+    <div class="ana-tanitim py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-7">
+                    <h1>Bilgiye Açılan Sessiz ve Modern Kapınız</h1>
+                    <p class="alt-yazi my-3">15.000'den fazla basılı kaynak, geniş okuma salonları ve dijital arşiv hizmetiyle araştırmacılarımızın yanındayız.</p>
+                    <a href="#kitaplar" class="btn btn-dark btn-lg me-2">Koleksiyonu İncele</a>
+                    <a href="https://kutuphane.medipol.edu.tr/" target="_blank" class="btn btn-outline-dark btn-lg">E-Kaynak Rehberi</a>
+                </div>
+                <div class="col-md-5">
+                    <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=600" alt="Ana Kütüphane Salonu" class="img-fluid cerceveli-resim">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hakkımızda Bölümü -->
+    <div id="hakkimizda" class="bolum-beyaz py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=600" alt="Kütüphane Kitap Rafları" class="img-fluid cerceveli-resim">
+                </div>
+                <div class="col-md-6">
+                    <h2 class="baslik ps-3 mb-3">Kütüphanemiz Hakkında</h2>
+                    <p>Araştırmacılar, üniversite öğrencileri ve tüm kitap dostları için sessiz, ferah ve donanımlı bir çalışma ortamı sunuyoruz.</p>
+                    <p>Edebiyattan bilime, tarihten bilişim teknolojilerine kadar geniş yelpazedeki arşivimizle her yaştan okuyucuya ücretsiz üyelik ve ödünç kitap alma imkanı sağlıyoruz.</p>
+                    <a href="#saatler" class="btn btn-warning mt-2">Ziyaret Saatlerini Gör</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Kitap Kategorileri Bölümü (Her Kartta Görsel ile) -->
+    <div id="kategoriler" class="bolum-acik-sari py-5">
+        <div class="container">
+            <h2 class="baslik ps-3 mb-4">Kitap Kategorilerimiz</h2>
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <div class="kutu p-3">
+                        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=500" alt="Edebiyat Kitapları" class="kucuk-resim mb-3">
+                        <h4>Türk ve Dünya Edebiyatı</h4>
+                        <p>Klasik romanlar, çağdaş öyküler, şiir seçkileri ve tiyatro eserlerinden oluşan zengin edebiyat rafımız.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="kutu p-3">
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=500" alt="Bilim ve Teknoloji" class="kucuk-resim mb-3">
+                        <h4>Bilim ve Teknoloji</h4>
+                        <p>Bilgisayar bilimleri, programlama, matematik, fizik ve mühendislik alanlarında güncel başvuru kaynakları.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="kutu p-3">
+                        <img src="https://images.unsplash.com/photo-1461360370896-922624d12aa1?w=500" alt="Tarih ve Felsefe" class="kucuk-resim mb-3">
+                        <h4>Tarih ve Felsefe</h4>
+                        <p>Medeniyet tarihi, biyografiler, düşünce akımları ve akademik araştırma dizileri.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Öne Çıkan Kitaplar Bölümü (Kapak Görselleri ile) -->
+    <div id="kitaplar" class="bolum-beyaz py-5">
+        <div class="container">
+            <h2 class="baslik ps-3 mb-4">Bu Ay Öne Çıkan Kitaplar</h2>
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <div class="kitap-kutusu p-4">
+                        <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=500" alt="Kürk Mantolu Madonna" class="kitap-kapak mb-3">
+                        <p class="kategori-etiket">EDEBİYAT</p>
+                        <h4>Kürk Mantolu Madonna</h4>
+                        <p>Yazar: Sabahattin Ali</p>
+                        <p>Raf Kodu: EDB-104 | Durum: Mevcut</p>
+                        <a href="#iletisim" class="btn btn-warning">Ödünç Bilgisi</a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="kitap-kutusu one-cikan-kitap p-4">
+                        <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?w=500" alt="Algoritmalara Giriş" class="kitap-kapak mb-3">
+                        <p class="kategori-etiket">BİLİŞİM & ALGORİTMA</p>
+                        <h4>Algoritmalara Giriş</h4>
+                        <p>Yazar: Thomas H. Cormen</p>
+                        <p>Raf Kodu: BLM-208 | Durum: Mevcut</p>
+                        <a href="#iletisim" class="btn btn-dark">Ödünç Bilgisi</a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="kitap-kutusu p-4">
+                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=500" alt="Kozmos" class="kitap-kapak mb-3">
+                        <p class="kategori-etiket">BİLİM TARİHİ</p>
+                        <h4>Kozmos</h4>
+                        <p>Yazar: Carl Sagan</p>
+                        <p>Raf Kodu: BLM-112 | Durum: Mevcut</p>
+                        <a href="#iletisim" class="btn btn-warning">Ödünç Bilgisi</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Okuma Salonları Fotoğraf Galerisi -->
+    <div id="galeri" class="bolum-acik-sari py-5">
+        <div class="container">
+            <h2 class="baslik ps-3 mb-4">Çalışma ve Okuma Salonlarımız</h2>
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=500" alt="Sessiz Çalışma Salonu" class="kucuk-resim">
+                    <p class="fw-bold mt-2">Sessiz Bireysel Çalışma Salonu</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=500" alt="Araştırma Arşivi" class="kucuk-resim">
+                    <p class="fw-bold mt-2">Nadir Eserler ve Süreli Yayınlar Bölümü</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <img src="https://images.unsplash.com/photo-1568667256549-094345857637?w=500" alt="Grup Çalışma Alanı" class="kucuk-resim">
+                    <p class="fw-bold mt-2">Öğrenci Grup Çalışma Masaları</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Çalışma Saatleri ve Kurallar -->
+    <div id="saatler" class="bolum-beyaz py-5">
+        <div class="container">
+            <h2 class="baslik ps-3 mb-4">Çalışma Saatleri ve Üyelik Bilgisi</h2>
+            <div class="duyuru-kutusu p-4">
+                <div class="row">
+                    <div class="col-md-6">
+                        <h4>Haftalık Açılış Saatleri</h4>
+                        <p>Hafta İçi (Pazartesi - Cuma): 08:30 - 22:00</p>
+                        <p>Cumartesi: 09:00 - 20:00</p>
+                        <p>Pazar: 10:00 - 18:00 (Sadece Okuma Salonu)</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h4>Ödünç Alma Kuralları</h4>
+                        <p>Üyeler aynı anda en fazla 3 kitap ödünç alabilir.</p>
+                        <p>Ödünç süresi 15 gündür ve 1 kez uzatılabilir.</p>
+                        <p>Kimlik kartınızla danışma masasından ücretsiz üye olabilirsiniz.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- İletişim ve Alt Bilgi -->
+    <div id="iletisim" class="alt-bilgi py-5">
+        <div class="container text-center">
+            <h2>İletişim ve Ulaşım</h2>
+            <p>Adres: Kültür Mahallesi, Kütüphane Caddesi No: 12</p>
+            <p>Telefon: 0 (228) 123 45 67 | E-posta: bilgi@bilgikutuphanesi.org</p>
+            <p>
+                <a href="https://maps.google.com" target="_blank" class="dis-link me-3">Haritada Konumu Gör</a>
+                <a href="https://kutuphane.medipol.edu.tr/" target="_blank" class="dis-link">Örnek Akademik Kütüphane Portalı</a>
+            </p>
+            <hr>
+            <p class="telif">2026 Bilgi Kütüphanesi - Tüm Hakları Saklıdır.</p>
+        </div>
+    </div>
+
+</body>
+</html>
