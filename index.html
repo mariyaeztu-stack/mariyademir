@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Tasarımı 11 Haftalık Ödev Portfolyosu</title>
+    <style>
+        * {
+            box-sizing: border-box;
+              margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #FFFDF5; 
+             color: #1a237e
+              font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+        }
+
+      
+        header {
+            background-color: #1A237E;
+            color: #FFFDF5;
+             padding: 40px 20px;
+            text-align: center;
+              border-bottom: 6px solid #FFB300;
+        }
+
+        header h1 {
+            font-size: 2.4rem;
+             letter-spacing: 1px;
+                margin-bottom: 10px;
+            color: #FFD54F;
+        }
+
+        header p {
+             font-size: 1.1rem;
+            color: #E8EAF6;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .ogrenci-bilgi {
+              display: inline-block;
+              margin-top: 15px;
+              background-color: #FFB300;
+             color: #1A237E;
+              padding: 6px 18px;
+             font-weight: bold;
+              border-radius: 20px;
+            font-size: 0.95rem;
+        }
+
+      
+        nav {
+            background-color: #FFF8E1;
+            padding: 15px 10px;
+            text-align: center;
+            border-bottom: 3px solid #1A237E;
+        }
+
+        nav a {
+            display: inline-block;
+             text-decoration: none;
+             color: #1A237E;
+             background-color: #FFFFFF;
+            border: 2px solid #1A237E;
+             padding: 6px 12px;
+             margin: 4px;
+             font-weight: bold;
+              font-size: 0.9rem;
+             border-radius: 6px;
+        }
+
+       
+        .container {
+            max-width: 1150px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .bolum-baslik {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 1.6rem;
+            color: #1A237E;
+              border-bottom: 3px dashed #FFB300;
+            padding-bottom: 10px;
+        }
+
+        .hafta-grid {
+             display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+       
+        .kart {
+            border: 3px solid #1A237E;
+             border-radius: 12px;
+             padding: 22px;
+             box-shadow: 6px 6px 0px #1A237E; /* Kalın gölge efekti */
+             display: flex;
+             flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .kart-ust {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .hafta-etiket {
+            background-color: #1A237E;
+            color: #FFFFFF;
+            padding: 4px 12px;
+              border-radius: 6px;
+             font-weight: bold;
+            font-size: 0.85rem;
+        }
+
+        .durum-etiket {
+            font-size: 0.8rem;
+             font-weight: bold;
+             color: #1A237E;
+            background-color: rgba(255, 255, 255, 0.7);
+            padding: 3px 8px;
+             border-radius: 4px;
+             border: 1px solid #1A237E;
+        }
+
+        .kart h2 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            color: #1A237E;
+        }
+
+        .kart p {
+            font-size: 0.95rem;
+            color: #263238;
+            margin-bottom: 20px;
+        }
+
+        .kart a.buton {
+            display: block;
+            text-align: center;
+             text-decoration: none;
+             background-color: #1A237E;
+            color: #FFD54F;
+              padding: 10px 15px;
+              border-radius: 6px;
+            font-weight: bold;
+              border: 2px solid #1A237E;
+        }
+
+        
+        .renk-1  { background-color: #FFE082; } 
+
+    .renk-2  { background-color: #80DEEA; } 
+     .renk-3  { background-color: #FFAB91; } 
+           .renk-4  { background-color: #C5E1A5;
+         } 
+          .renk-5  { background-color: #CE93D8; } 
+         .renk-6  { background-color: #90CAF9; } 
+        .renk-7  {
+             background-color: #FFF59D; } 
+        .renk-8  { background-color: #80CBC4; }
+        .renk-9  {
+             background-color: #FFCC80; }
+    .renk-10 { background-color: #B39DDB; } 
+        .renk-11 { background-color: #A5D6A7; } 
+
+        footer {
+            background-color: #1A237E;
+            color: #FFFDF5;
+            text-align: center;
+            padding: 25px 15px;
+            margin-top: 60px;
+            border-top: 6px solid #FFB300;
+        font-size: 0.95rem;
+        }
+</style>
+</head>
+<body>
+
+        <header>
+        <h1>WEB TASARIMI DERSİ ÖDEVLER</h1>
+       
+        <div class="ogrenci-bilgi">Hazırlayan: MARİYA DEMİR| Bilgisayar Programcılığı</div>
+       </header>
+
+    
+    <nav>
+        <a href="index.html">Ana Sayfa</a>
+        <a href="hafta1.html">1. Hafta</a>
+        <a href="hafta2.html">2. Hafta</a>
+        <a href="hafta3.html">3. Hafta</a>
+        <a href="hafta4.html">4. Hafta</a>
+        <a href="hafta5.html">5. Hafta</a>
+        <a href="hafta6.html">6. Hafta</a>
+        <a href="hafta7.html">7. Hafta</a>
+        <a href="hafta8.html">8. Hafta</a>
+        <a href="hafta9.html">9. Hafta</a>
+        <a href="hafta10.html">10. Hafta</a>
+        <a href="hafta11.html">11. Hafta</a>
+    </nav>
+
+<div class="container">
+  <h2 class="bolum-baslik">Haftalık Çalışma Kartları</h2>
+<div class="hafta-grid">
+            
+         
+            <div class="kart renk-1">
+              <div>
+             <div class="kart-ust">
+              <span class="hafta-etiket">1. HAFTA</span>
+              <span class="durum-etiket">HTML Temelleri</span>
+            </div>
+           <h2>1. Hafta Ödevi</h2>
+          
+             </div>
+            <a href="hafta1.html" class="buton">1. Hafta Sayfasına Git </a>
+            </div>
+
+
+
+            <div class="kart renk-2">
+             <div>
+              <div class="kart-ust">
+
+
+
+
+                <span class="hafta-etiket">2. HAFTA</span>
+               <span class="durum-etiket">Metin  Liste</span>
+              </div>
+               <h2>2. Hafta Ödevi</h2>
+              
+              </div>
+             <a href="hafta2.html" class="buton">2. Hafta Sayfasına Git </a>
+            </div>
+
+         
+        <div class="kart renk-3">
+          <div>
+        <div class="kart-ust">
+         <span class="hafta-etiket">3. HAFTA</span>
+        <span class="durum-etiket">Bağlantılar</span>
+      </div>
+       <h2>3. Hafta Ödevi</h2>
+       
+        </div>
+         <a href="hafta3.html" class="buton">3. Hafta Sayfasına Git </a>
+            </div>
+
+            
+
+          
+         <div class="kart renk-4">
+         <div>
+         <div class="kart-ust">
+         <span class="hafta-etiket">4. HAFTA</span>
+        <span class="durum-etiket">CSS Giriş</span>
+         </div>
+         <h2>4. Hafta Ödevi</h2>
+            
+          </div>
+            <a href="hafta4.html" class="buton">4. Hafta Sayfasına Git </a>
+            </div>
+
+          
+
+    <div class="kart renk-5">
+     <div>
+     <div class="kart-ust">
+     <span class="hafta-etiket">5. HAFTA</span>
+     <span class="durum-etiket">Seçiciler</span>
+      </div>
+      <h2>5. Hafta Ödevi</h2>
+       
+          </div>
+          <a href="hafta5.html" class="buton">5. Hafta Sayfasına Git </a>
+            </div>
+
+         
+            <div class="kart renk-6">
+         <div>
+           <div class="kart-ust">
+           <span class="hafta-etiket">6. HAFTA</span>
+           <span class="durum-etiket">Dikey Menü</span>
+           </div>
+           <h2>6. Hafta Ödevi</h2>
+          
+          </div>
+            <a href="hafta6.html" class="buton">6. Hafta Sayfasına Git </a>
+            </div>
+
+           
+
+
+            <div class="kart renk-7">
+             <div>
+             <div class="kart-ust">
+          <span class="hafta-etiket">7. HAFTA</span>
+           <span class="durum-etiket">Yatay Menü</span>
+          </div>
+         <h2>7. Hafta Ödevi</h2>
+         
+            </div>
+            <a href="hafta7.html" class="buton">7. Hafta Sayfasına Git </a>
+            </div>
+
+            <div class="kart renk-8">
+           <div>
+              <div class="kart-ust">
+             <span class="hafta-etiket">8. HAFTA</span>
+            <span class="durum-etiket">Sayfa Düzeni</span>
+              </div>
+
+
+
+
+
+            <h2>8. Hafta Ödevi</h2>
+        
+        </div>
+          <a href="hafta8.html" class="buton">8. Hafta Sayfasına Git </a>
+            </div>
+
+
+           
+      <div class="kart renk-9">
+         <div>
+        <div class="kart-ust">
+        <span class="hafta-etiket">9. HAFTA</span>
+      <span class="durum-etiket">Formlar / Tablo</span>
+          </div>
+          <h2>9. Hafta Ödevi</h2>
+           
+             </div>
+             <a href="hafta9.html" class="buton">9. Hafta Sayfasına Git </a>
+            </div>
+
+           
+
+
+
+            <div class="kart renk-10">
+            <div>
+            <div class="kart-ust">
+            <span class="hafta-etiket">10. HAFTA</span>
+         <span class="durum-etiket">Tasarım</span>
+            </div>
+        <h2>10. Hafta Ödevi</h2>
+    
+    </div>
+ <a href="hafta10.html" class="buton">10. Hafta Sayfasına Git </a>
+            </div>
+
+
+
+
+
+
+            <div class="kart renk-11">
+            <div>
+             <div class="kart-ust">
+             <span class="hafta-etiket">11. HAFTA</span>
+             <span class="durum-etiket">Proje / Final</span>
+            </div>
+             <h2>11. Hafta Ödevi</h2>
+            </div>
+             <a href="hafta11.html" class="buton">11. Hafta Sayfasına Git </a>
+            </div></div>
+
+
+
+
+
+             <div class="kart renk-11">
+            <div>
+             <div class="kart-ust">
+             <span class="hafta-etiket">12. HAFTA</span>
+             <span class="durum-etiket">Proje / Final</span>
+            </div>
+             <h2>12. Hafta Ödevi</h2>
+            </div>
+             <a href="hafta12.html" class="buton">12. Hafta Sayfasına Git </a>
+            </div></div></div>
+    <footer><p>Haftalık Ödev Portfolyosu</p></footer>
+</body>
+</html>
